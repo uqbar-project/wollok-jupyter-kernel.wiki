@@ -2,7 +2,7 @@
 ## Installation
 
 - Install [Python](https://realpython.com/installing-python/)
-- Install [VSCode](https://code.visualstudio.com/download), with the following extensions
+- Install [VSCode](https://code.visualstudio.com/download), with [the following profile](https://github.com/uqbar-project/wollok-jupyter-kernel/blob/main/dev/Python.code-profile)
 
 ### From Git using Conda
 
