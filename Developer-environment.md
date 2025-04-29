@@ -29,7 +29,6 @@ Simply run
 python -m unittest -v
 ```
 
-___
 
 ## Running tests
 
