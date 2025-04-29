@@ -21,14 +21,6 @@ After that, you can select a kernel from Jupyter Notebook file, "Wollok" and ".c
 
 Restart the kernel and enjoy it!
 
-## Testing
-
-Simply run
-
-```bash
-python -m unittest -v
-```
-
 
 ## Running tests
 
