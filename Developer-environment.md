@@ -9,7 +9,7 @@
 To install `wollok_kernel` from git into a Conda environment:
 
 ```bash
-git clone https://github.com/jupyter/wollok_kernel
+git clone https://github.com/uqbar-project/wollok-jupyter-kernel
 cd wollok_kernel
 conda create -n ker jupyter
 conda activate ker
