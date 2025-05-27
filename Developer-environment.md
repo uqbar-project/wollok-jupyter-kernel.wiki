@@ -35,7 +35,7 @@ python -m unittest -v
 Create a virtual environment
 ```
 python -m venv pypi-build-env
-source pypi-build-env/bin/activate  # En Windows usa `pypi-build-env\Scripts\activate`
+source pypi-build-env/bin/activate  # In Windows use `pypi-build-env\Scripts\activate`
 ```
 
 Install tools & create the distribution package:
@@ -66,53 +66,3 @@ Deactivate the virtual environment:
 ```bash
 deactivate
 ```
-
-
-
-
-
-
-You said:
-twine upload dist/* me pide un API token, de dónde lo saco?
-
-
-ChatGPT said:
-¡Claro! Para obtener el API token de PyPI, seguí estos pasos:
-
-🔑 Obtener un API Token de PyPI
-1️⃣ Ingresá a https://pypi.org/ y logueate con tu cuenta.
-
-2️⃣ En la esquina superior derecha, hacé clic en tu usuario y elegí "Your account".
-
-3️⃣ En la sección "API tokens", hacé clic en "Add API token".
-
-4️⃣ Dale un nombre descriptivo (por ejemplo, "wollok-kernel-release") y elegí un scoped token para el proyecto (o global si lo preferís).
-
-5️⃣ Hacé clic en "Add token".
-
-6️⃣ PyPI te va a mostrar el token una sola vez. Copialo y guardalo en un lugar seguro.
-
-🔑 Usar el token con twine
-La forma más sencilla es pasarle el token con el flag -u __token__ -p <TOKEN>:
-
-bash
-Copy
-Edit
-twine upload -u __token__ -p <TU_TOKEN> dist/*
-🔒 Reemplazá <TU_TOKEN> por el token real.
-
-📢 Importante:
-✅ NUNCA compartas tu token en público.
-✅ Podés también configurarlo en ~/.pypirc para evitar escribirlo cada vez, si querés.
-
-¿Querés que te muestre cómo configurarlo con ~/.pypirc para no tener que escribirlo cada vez?
-
-
-
-
-
-
-
-
-
-
