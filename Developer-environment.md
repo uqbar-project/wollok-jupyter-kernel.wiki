@@ -11,8 +11,9 @@ To install `wollok_kernel` from git into a Conda environment:
 ```bash
 git clone https://github.com/uqbar-project/wollok-jupyter-kernel
 cd wollok_kernel
-conda create -n ker jupyter
-conda activate ker
+conda create -n wollok jupyter
+conda activate wollok
+conda env list    -- wollok should appear
 cd ..
 pip install .
 ```
