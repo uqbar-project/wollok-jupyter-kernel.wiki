@@ -9,3 +9,5 @@
 <img width="273" alt="install_01_select_kernel" src="https://github.com/user-attachments/assets/8cf97362-18b4-4b57-b36a-c6233fb822f7" />
 
 <img width="624" alt="install_02_select_kernel" src="https://github.com/user-attachments/assets/6603c6e6-0071-4df3-b867-727f9d93878b" />
+
+![demoWollokJupyter](https://github.com/user-attachments/assets/4c2b7d9a-dbe3-4a5e-87b7-d553b1c6b831)
